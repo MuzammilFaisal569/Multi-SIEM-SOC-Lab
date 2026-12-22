@@ -66,3 +66,13 @@ index=main sourcetype=linux_secure earliest="12/19/2026:07:39:00" latest="12/19/
 
 ## Disclaimer
 All testing was performed in an authorized, isolated lab environment for educational purposes only.
+
+
+---
+
+## Additional SOC Simulation — TryHackMe SOC Simulator
+
+- **Scenario:** Phishing & Firewall alert triage (SOC Level 1 practical)
+- **Result:** 5 alerts triaged and closed with accurate True Positive / False Positive classification (MTTR ~7 minutes)
+- **Details:** Investigated suspicious inbound external links and firewall-blocked blacklisted URLs; documented affected entities and escalation rationale
+- **Public Summary:** [View verified SOC Simulator result](https://tryhackme.com/soc-sim/public-summary/a6765d1096e8d448864815b65fbad206ec8daa4f54c87096b8796d67354475826101e154f988c7d578ad2440f8913d5f)
